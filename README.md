@@ -5,7 +5,10 @@
 <h1 align="center">Vain</h1>
 
 <p align="center">
-  A lightweight screen recorder for Windows that keeps the whole session and saves instant replays from it.<br>
+  A lightweight screen recorder for Windows that keeps the whole session and saves instant replays from it.
+</p>
+
+<p align="center" dir="rtl">
   مسجّل شاشة خفيف لنظام Windows يحفظ الجلسة كاملة ويستخرج منها لقطات فورية.
 </p>
 
@@ -121,7 +124,7 @@ Recordings stay on your computer. There is no account, no cloud and no telemetry
 
 ### المتطلبات
 
-- Windows 10 (إصدار 2004 أو أحدث) أو Windows 11، بنظام 64 بت
+- نظام Windows 10 (إصدار 2004 أو أحدث) أو Windows 11، بمعمارية 64 بت
 - يُفضّل كرت شاشة يدعم الترميز
 
 جُرّب البرنامج على Windows 11 مع كرت NVIDIA. كروت AMD وIntel ونظام Windows 10 مدعومة لكنها لم تُجرَّب بعد.
